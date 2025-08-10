@@ -1,0 +1,10 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+"When generating code:
+Keep it minimal and efficient.
+Maintain consistency with existing code.
+Do not introduce unused or unnecessary code.
+Optimize for clarity and maintainability."
