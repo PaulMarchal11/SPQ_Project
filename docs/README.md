@@ -1,4 +1,4 @@
-# SPQ - Stock Portfolio Quantification
+# SPQ - S&P 500 Quantitave Trading Bot
 
 A comprehensive algorithmic trading system with enhanced portfolio management, market condition awareness, and performance testing capabilities.
 
